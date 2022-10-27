@@ -8,19 +8,21 @@ Get Automator
 ````
  wget https://raw.githubusercontent.com/AROA-DEV/automator/main/automator.sh
 ````
-testing branch
+Testing branch
 ````
  wget https://raw.githubusercontent.com/AROA-DEV/automator/Beta-testing/automator.sh
 ````
 > :warning: These are made and tested for Debian11 somethings may work on other distros using the apt package manager
 
-make the Automator script runnable
+Make the Automator script runnable
 ````
  chmod +x automator.sh
 ````
-run Automator
+Run Automator
 ````
  ./automator.sh
 ````
 
 ### :open_file_folder: In the Dedicated folder we are starting to create a version for more Distros (Beta branch)
+
+This is in the early stages, so we are working on the Debian-based systems and arch Linux
