@@ -33,3 +33,7 @@ https://raw.githubusercontent.com/AROA-DEV/Automator/Beta-testing/Dedicated/Auto
 ````
 Make Automated install scrip runnable
 ````
+chmod +x 
+````
+Run it
+````
