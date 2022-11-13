@@ -1,13 +1,12 @@
-## system:
+## System tools:
 
  - system setup:
    - will install Automator and automator-update on the system bin directory
-   - external tools that will be installed: git, python, python3, python3-pip, curl, wget, nmon, neofetch.
-   
+   - external tools that will be installed: git, python, python3, python3-pip, curl, wget, nmon, neofet
  - system:
    - some commands from the system ( sreboot, sshutdown, clear, ip, ping, new user, remove user)
 
-## and automated install for tools:
+## Automated install for tools:
 
 - Office tools:
  - 7zip
@@ -35,8 +34,6 @@
    
 - Anty Virus
    - ClamAV
-
-
 
 ## Upcoming features:
 ( the check features checked are available in the beta branch but haven't made it to the release version )
