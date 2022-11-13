@@ -1,5 +1,3 @@
-# Welcome to the Automator Wiki!
-
 ### What is Automator?
 
 Automator is a tool for the automated installation of some popular tools for Linux, it is a really simple tool and it started because of the frustration of having to install all the tools in newly made VMs. Currently, it only installs the tools we usually use, and we are working on adding more. We appreciate any recommendations for any tools that we can add.
