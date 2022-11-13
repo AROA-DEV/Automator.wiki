@@ -1,13 +1,11 @@
-# On the main branch
-
 ## system:
 
  - system setup:
-   - will install automator and automator-update on the system bin directory
-   - extarnal tools that will be installed: git, python, python3, python3-pip, curl, wget, nmon, neofetch.
+   - will install Automator and automator-update on the system bin directory
+   - external tools that will be installed: git, python, python3, python3-pip, curl, wget, nmon, neofetch.
    
  - system:
-   - some comands from the system ( sreboot, sshutdown, clear , ip , ping, new user, remuve user)
+   - some commands from the system ( sreboot, sshutdown, clear, ip, ping, new user, remove user)
 
 ## and automated install for tools:
 
@@ -28,7 +26,7 @@
   - Havoc Client ( may need some changes in the future )
   - Havoc Team server ( may need some changes in the future )
 
-- Wireles tools:
+- Wireless tools:
   - wifite2
   - wireshark
 
@@ -41,7 +39,7 @@
 
 
 ## Upcoming features:
-( the check features checked are avaleable in the beta branch but havent made it to the release version )
+( the check features checked are available in the beta branch but haven't made it to the release version )
 
 
 
