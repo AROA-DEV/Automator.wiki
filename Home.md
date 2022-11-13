@@ -29,7 +29,7 @@ The automated installer will check for your distro and if it is one that we have
 
 Download Automated install runnable 
 ````
-https://raw.githubusercontent.com/AROA-DEV/Automator/Beta-testing/Dedicated/Automatorsetup.sh
+wget https://raw.githubusercontent.com/AROA-DEV/Automator/Beta-testing/Dedicated/Automatorsetup.sh
 ````
 Make Automated install scrip runnable
 ````
