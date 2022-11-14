@@ -3,22 +3,22 @@
  - system setup:
    - will install Automator and automator-update on the system bin directory
    - external tools that will be installed: git, python, python3, python3-pip, curl, wget, nmon, neofet
- - system:
+### system:
    - some commands from the system ( sreboot, sshutdown, clear, ip, ping, new user, remove user)
 
 ## Automated install for tools:
 
-- Office tools:
- - 7zip
+### Office tools:
+  - 7zip
 
-- Osint tools:
+### Osint tools:
   - Osintgram
   - Recon-ng
   - phoneinfoga
   - nmap
   - Profil3r
 
-- Exploit tools:
+### Exploit tools:
   - metasploit
   - setoolkit
   - metasploit install type 2
