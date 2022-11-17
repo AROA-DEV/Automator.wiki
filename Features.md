@@ -25,14 +25,14 @@
   - Havoc Client ( may need some changes in the future )
   - Havoc Team server ( may need some changes in the future )
 
-- Wireless tools:
+### Wireless tools:
   - wifite2
   - wireshark
 
-- vulnerability detection tools:
+### vulnerability detection tools:
    - lynis
    
-- Anty Virus
+### Anty Virus
    - ClamAV
 
 ## Upcoming features:
